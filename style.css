@@ -1,0 +1,40 @@
+header {
+    display: flex;
+    justify-content: space-between;
+    background: #34b0dd;
+    color: #ffff;
+    padding: 15px;
+}
+
+nav a {
+    color: #ffff;
+    text-decoration: none;
+    margin: 0 10px;
+}
+.hero {
+    text-align: center;
+    padding: 60px;
+}
+
+section {
+    padding: 40px;
+}
+
+.project {
+    background: #ffff;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+
+    margin: 15px 0;
+    padding: 15px;
+}
+
+.project a{
+    display: inline-block;
+    background: #34b0dd;
+    color: #ffff;
+    border-radius: 5px;
+    margin-top: 10px;
+    padding: 8px 15px;
+    text-decoration: none;
+}
